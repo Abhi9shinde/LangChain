@@ -54,7 +54,9 @@ template2 = PromptTemplate(
     input_variables=["text"],
 )
 
-parser = StrOutputParser()
+parser = (
+    StrOutputParser()
+)  # This parser will parse the output of the model into a string
 
 chain = template1 | model | parser | template2 | model | parser
 
