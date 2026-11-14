@@ -79,6 +79,13 @@ committed. The repository's `.gitignore` excludes `.env` and `venv`.
    conversation history using system, human, and AI messages.
 7. [`Chains/`](../Chains/) combines prompts, models, parsers, and routing into
    reusable workflows.
+8. [`DocumentLoader/`](../DocumentLoader/) turns files and web pages into
+   LangChain `Document` objects.
+9. [`TextSplitters/`](../TextSplitters/) divides large documents into useful
+   retrieval chunks.
+10. [`vectorStore/`](../vectorStore/) stores embeddings for similarity search.
+11. [`Retriever/`](../Retriever/) retrieves relevant context using different
+    data sources and search strategies.
 
 [`test2.py`](../test2.py) is the end-to-end Hugging Face endpoint example
 described in the model notes. [`template.json`](../template.json) is the

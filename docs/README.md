@@ -13,6 +13,16 @@ the topic notes in this order:
    `TypedDict`, Pydantic, and validation.
 5. [`chains/`](./chains/README.md) - linear, sequential, parallel, and
    conditional workflows.
+6. [`document_loader/`](./document_loader/README.md) - loading text, CSV, PDF,
+   and web content into LangChain documents.
+7. [`runnables/`](./runnables/README.md) - sequences, parallel execution,
+   passthrough values, lambdas, and Runnable composition.
+8. [`text_splitter/`](./text_splitter/README.md) - character, recursive,
+   language-aware, and semantic chunking.
+9. [`vector_store/`](./vector_store/README.md) - embeddings and Chroma
+   persistence.
+10. [`retriever/`](./retriever/README.md) - vector, Wikipedia, MMR,
+    contextual-compression, and multi-query retrieval.
 
 The notes link back to every lesson source in the repository. They explain
 what each file demonstrates, what its important lines do, why the technique is
