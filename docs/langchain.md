@@ -86,6 +86,11 @@ committed. The repository's `.gitignore` excludes `.env` and `venv`.
 10. [`vectorStore/`](../vectorStore/) stores embeddings for similarity search.
 11. [`Retriever/`](../Retriever/) retrieves relevant context using different
     data sources and search strategies.
+12. [`RAG/`](../RAG/) combines retrieval with prompt augmentation and model
+    generation.
+13. [`Tools/`](../Tools/) exposes callable capabilities with schemas.
+14. [`ToolCalling/`](../ToolCalling/) shows how models request tools and how
+    applications execute them.
 
 [`test2.py`](../test2.py) is the end-to-end Hugging Face endpoint example
 described in the model notes. [`template.json`](../template.json) is the

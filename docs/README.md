@@ -23,6 +23,12 @@ the topic notes in this order:
    persistence.
 10. [`retriever/`](./retriever/README.md) - vector, Wikipedia, MMR,
     contextual-compression, and multi-query retrieval.
+11. [`rag/`](./rag/README.md) - transcript indexing, retrieval, augmentation,
+    and grounded generation.
+12. [`tools/`](./tools/README.md) - built-in tools, custom tools, schemas, and
+    toolkits.
+13. [`toolcalling/`](./toolcalling/README.md) - model tool-call requests,
+    execution, and final responses.
 
 The notes link back to every lesson source in the repository. They explain
 what each file demonstrates, what its important lines do, why the technique is
