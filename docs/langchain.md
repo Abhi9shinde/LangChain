@@ -91,6 +91,8 @@ committed. The repository's `.gitignore` excludes `.env` and `venv`.
 13. [`Tools/`](../Tools/) exposes callable capabilities with schemas.
 14. [`ToolCalling/`](../ToolCalling/) shows how models request tools and how
     applications execute them.
+15. [`Project/Multi-Agent-AI-Research-System/`](../Project/Multi-Agent-AI-Research-System/)
+    combines search and reader agents with writer and critic chains.
 
 [`test2.py`](../test2.py) is the end-to-end Hugging Face endpoint example
 described in the model notes. [`template.json`](../template.json) is the

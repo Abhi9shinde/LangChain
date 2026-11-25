@@ -29,6 +29,8 @@ the topic notes in this order:
     toolkits.
 13. [`toolcalling/`](./toolcalling/README.md) - model tool-call requests,
     execution, and final responses.
+14. [`ai_agents/`](./ai_agents/README.md) - agent construction, tools, orchestration,
+    and multi-stage research workflows.
 
 The notes link back to every lesson source in the repository. They explain
 what each file demonstrates, what its important lines do, why the technique is
