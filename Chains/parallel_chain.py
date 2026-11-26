@@ -26,7 +26,6 @@ prompt3 = PromptTemplate(
     input_variables=["notes", "quiz"],
 )
 
-parser = StrOutputParser()
 
 parallel_chain = RunnableParallel(
     {
